@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eyob Maru — SQL Server database professional transitioning into data analytics. Explore SQL, Power BI, Python and AWS projects.">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Eyob Maru | Data Analytics Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Eyob Maru home">eyob<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu <span aria-hidden="true">+</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume external" data-link="resume" aria-disabled="true" title="Resume link not configured">Résumé <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="wrap hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> SQL Server DBA &amp; aspiring data analyst</p>
+        <h1 id="hero-title">Turning data into<br> <em>better decisions.</em></h1>
+        <p class="intro">Hi, I'm Eyob Maru. I bring years of experience managing business-critical databases to a new focus on data analysis, visualization, and reporting.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="button secondary external" data-link="github" aria-disabled="true">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="location">Based in Silver Spring, Maryland · Washington, DC metro area</p>
+      </div>
+      <div class="hero-panel" aria-label="My approach: reliable data, thoughtful analysis, clear insights">
+        <div class="panel-top"><span>MY APPROACH</span><span class="panel-indicator" aria-hidden="true"></span></div>
+        <div class="pipeline">
+          <div class="pipeline-row"><span class="step-icon source-icon" aria-hidden="true"><i></i><i></i><i></i></span><div><strong>Reliable data</strong><small>SQL · Database foundations</small></div></div>
+          <div class="connector" aria-hidden="true"></div>
+          <div class="pipeline-row"><span class="step-icon analysis-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><strong>Thoughtful analysis</strong><small>Python · DAX · Data modeling</small></div></div>
+          <div class="connector" aria-hidden="true"></div>
+          <div class="pipeline-row"><span class="step-icon result-icon" aria-hidden="true"><i></i><i></i><i></i></span><div><strong>Clear insights</strong><small>Power BI · Reporting</small></div></div>
+        </div>
+        <div class="panel-bottom">From data infrastructure to business intelligence.</div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">Portfolio</p><h2 id="projects-title">Selected projects</h2></div><p>Hands-on work spanning analytics, cloud data, and database engineering.</p></div>
+      <div class="project-grid">
+        <!-- Edit project descriptions here. Add a matching URL in config.js for each data-link. -->
+        <article class="project-card">
+          <div class="project-visual chart-visual" aria-hidden="true"><div class="chart-header"><span>SALES ANALYSIS</span><span>POWER BI</span></div><div class="chart-bars"><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:53%"></i><i style="--h:83%"></i><i style="--h:70%"></i><i style="--h:95%"></i><i style="--h:79%"></i><i style="--h:100%"></i></div><small>Illustrative graphic · not project results</small></div>
+          <div class="project-content">
+            <p class="project-type">Analytics · Learning project</p>
+            <h3>Sales Performance Analysis</h3>
+            <p>Exploring revenue trends, date tables, regional performance, and year-over-year comparisons through interactive reports and DAX measures.</p>
+            <ul class="tags" aria-label="Technologies"><li>Power BI</li><li>DAX</li><li>Data modeling</li></ul>
+            <a class="project-link external" data-link="sales" aria-disabled="true">GitHub repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual cloud-visual" aria-hidden="true"><div class="chart-header"><span>SHOPFLOW</span><span>AWS</span></div><div class="mini-flow"><span>S3</span><b>→</b><span>Glue</span><b>→</b><span>Athena</span></div><div class="flow-caption">CSV ingestion → catalog → SQL exploration</div></div>
+          <div class="project-content">
+            <p class="project-type">Cloud analytics · Practice project</p>
+            <h3>ShopFlow Data Pipeline</h3>
+            <p>Practicing cloud data ingestion and querying with Amazon S3, AWS Glue and Athena, with event-driven automation and DynamoDB exploration.</p>
+            <ul class="tags" aria-label="Technologies"><li>AWS</li><li>SQL</li><li>Python</li></ul>
+            <a class="project-link external" data-link="shopflow" aria-disabled="true">GitHub repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual code-visual" aria-hidden="true"><div class="chart-header"><span>SQL UTILITIES</span><span>T-SQL</span></div><div class="code-lines"><span><b>SELECT</b> database_name,</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; user_name</span><span><b>FROM</b> security_audit;</span></div><small>Illustrative SQL snippet</small></div>
+          <div class="project-content">
+            <p class="project-type">Database engineering · Scripts</p>
+            <h3>SQL Server Administration Toolkit</h3>
+            <p>Reusable T-SQL scripts for database ownership reporting and management, orphaned-user discovery, and everyday administration tasks.</p>
+            <ul class="tags" aria-label="Technologies"><li>SQL Server</li><li>T-SQL</li><li>Automation</li></ul>
+            <a class="project-link external" data-link="sqlToolkit" aria-disabled="true">GitHub repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><div><p class="eyebrow">Toolbox</p><h2 id="skills-title">Skills &amp; technologies</h2></div><p>A strong database foundation, with growing capabilities in business intelligence and analytics.</p></div>
+      <div class="skills-grid">
+        <article class="skill-group"><h3>Data analysis &amp; reporting</h3><p class="skill-note">Developing through hands-on projects</p><ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Python</li><li>Data visualization</li><li>Data cleaning</li></ul></article>
+        <article class="skill-group"><h3>Databases &amp; SQL</h3><p class="skill-note">Professional experience</p><ul class="tags"><li>SQL Server</li><li>T-SQL</li><li>Query optimization</li><li>Performance tuning</li><li>SSIS</li><li>SSRS</li></ul></article>
+        <article class="skill-group"><h3>Cloud &amp; tooling</h3><p class="skill-note">Professional experience and practice</p><ul class="tags"><li>AWS</li><li>Azure</li><li>Git &amp; GitHub</li><li>Amazon S3</li><li>AWS Glue</li><li>Athena</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section wrap experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow">Background</p><h2 id="experience-title">Experience</h2></div></div>
+      <div class="experience-grid">
+        <div class="about"><h3>From databases to analytics.</h3><p>My background is in SQL Server administration, where I supported critical systems, investigated performance issues, managed data migrations, and worked with developers to solve complex data problems.</p><p>I'm now building on that foundation with Power BI, Python, and cloud analytics to turn reliable data into meaningful business insights.</p><a class="text-link external" data-link="resume" aria-disabled="true">View full résumé <span aria-hidden="true">↗</span></a></div>
+        <div class="timeline">
+          <article><p class="date">2023 – 2025</p><h3>SQL Server Database Administrator</h3><p class="company">Xscion Solutions · Federal Reserve Bank of Richmond</p><p>Supported SQL Server environments, high availability, performance troubleshooting, database automation, and disaster recovery.</p></article>
+          <article><p class="date">2012 – 2015</p><h3>Junior SQL Server DBA</h3><p class="company">National Institutes of Health (NIH)</p><p>Supported database administration and maintenance in an enterprise environment.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s connect.</h2><p>I'm interested in opportunities in data analysis, business intelligence, and SQL-focused roles.</p></div>
+      <div class="contact-links"><a class="button primary external" data-link="linkedin" aria-disabled="true">LinkedIn <span aria-hidden="true">↗</span></a><a class="button secondary external" data-link="resume" aria-disabled="true">Résumé <span aria-hidden="true">↗</span></a><a class="button secondary external" data-link="github" aria-disabled="true">GitHub <span aria-hidden="true">↗</span></a><a class="button secondary external" data-link="email" hidden>Email <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year">2026</span> Eyob Maru</span><a href="#home">Back to top ↑</a></footer>
+  <noscript><p class="noscript">Enable JavaScript to activate configured external links.</p></noscript>
+</body>
+</html>
