@@ -14,11 +14,10 @@ Then visit http://localhost:8000.
 
 ## Customize before publishing
 
-1. Open `config.js` and fill in the real URLs for your GitHub profile, LinkedIn, Google Docs résumé and three project repositories. The optional email field accepts a `mailto:` link. Empty links are intentionally inactive.
-2. In Google Docs, make a separate public-facing résumé copy. Set general access to **Anyone with the link → Viewer** if you want recruiters to open it without requesting access. Remove personal information you don't want to share publicly.
-3. Edit project descriptions, technologies, skills and experience in `index.html`. The starting content reflects known prior work and learning projects; verify dates, wording and project status. Replace the illustrative project visuals with your actual dashboard/project screenshots if desired. Do not present illustrative bars as real project findings.
-4. In `styles.css`, change the custom properties at the top to customize the palette. The existing layout is optimized for desktop and mobile.
-5. To add a project, duplicate a project article inside the project grid, replace its description, and add a uniquely named entry to `config.js` matching the new link's `data-link` attribute. The URL must be HTTPS.
+1. Open `config.js` and fill in the real URLs for your GitHub profile, LinkedIn and three project repositories. The optional email field accepts a `mailto:` link. Empty links are intentionally inactive.
+2. Edit project descriptions, technologies, skills and about section in `index.html`. The starting content reflects known prior work and learning projects; verify wording and project status. Replace the illustrative project visuals with your actual dashboard/project screenshots if desired. Do not present illustrative bars as real project findings.
+3. In `styles.css`, change the custom properties at the top to customize the palette. The existing layout is optimized for desktop and mobile.
+4. To add a project, duplicate a project article inside the project grid, replace its description, and add a uniquely named entry to `config.js` matching the new link's `data-link` attribute. The URL must be HTTPS.
 
 ## Deploy on GitHub Pages
 
@@ -55,7 +54,7 @@ Official GitHub guide: https://docs.github.com/en/pages/quickstart
 
 ## Files
 
-- `index.html` — Sections, personal information, project cards, experience and links
+- `index.html` — Sections, personal information, project cards, about section and links
 - `styles.css` — Design, responsive layout and accessibility styles
 - `config.js` — All external link destinations in one place
 - `script.js` — Link validation, mobile navigation and dynamic copyright year

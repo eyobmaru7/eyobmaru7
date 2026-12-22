@@ -21,7 +21,6 @@ a[aria-disabled="true"] { cursor: default; opacity: .64; }
 .wordmark { color: var(--ink); font-size: 32px; letter-spacing: -2.5px; font-weight: 750; line-height: 1; }
 .wordmark span { color: var(--accent); }
 .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14px; font-weight: 550; }
-.nav-resume { padding: 8px 14px; border: 1px solid var(--line); border-radius: 6px; }
 .menu-toggle { color: var(--ink); background: transparent; border: 1px solid var(--line); padding: 7px 12px; border-radius: 5px; font: inherit; }
 .hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 64px; align-items: center; padding-block: 78px 72px; }
 .eyebrow { text-transform: uppercase; font-size: 11px; letter-spacing: 1.5px; color: var(--accent); font-weight: 750; margin: 0 0 14px; }
@@ -89,6 +88,7 @@ h3 { font-size: 19px; line-height: 1.35; letter-spacing: -.3px; margin-bottom: 1
 .skill-group h3 { font-size: 17px; margin-bottom: 5px; }
 .skill-note { color: var(--muted); font-size: 12px; }
 .experience-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; }
+.about { max-width: 780px; }
 .about p, .timeline article > p:not(.date):not(.company) { color: var(--muted); font-size: 14px; }
 .text-link { color: var(--accent); font-weight: 650; border-bottom: 1px solid currentColor; font-size: 14px; }
 .timeline { border-left: 1px solid #b9c7bb; padding-left: 25px; }
