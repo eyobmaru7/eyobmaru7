@@ -1,67 +1,25 @@
-# Eyob Maru — Data Analytics Portfolio
+# Eyob Maru — Data Analyst Portfolio
 
-A lightweight, responsive static portfolio built with HTML, CSS and vanilla JavaScript. There is no build step, framework, external dependency or backend.
+This portfolio is a standalone static site. All HTML and CSS are in index.html, with no scripts or external dependencies. GitHub, LinkedIn and SQL Queries are ordinary HTML hyperlinks.
 
-## Run locally
+## Publish or update
 
-Open `index.html` in a browser, or start a simple local server inside this folder:
+1. Put index.html in the root of your existing GitHub Pages repository, replacing the old index.html. Do not rename it.
+2. Preview it by double-clicking index.html. Test GitHub, LinkedIn and the SQL Queries project.
+3. Open Git Bash in the repository folder, then run:
+   git status
+   git add index.html README.md
+   git commit -m "Update portfolio and social links"
+   git push
+4. Wait for the GitHub Pages deployment to finish under Actions. In Settings > Pages, verify the publishing branch and source folder match the files you updated.
+5. Open the deployed site and press Ctrl+F5 to refresh. If necessary, try a private browser window.
 
-```bash
-python -m http.server 8000
-```
+The older styles.css, script.js, config.js and favicon.svg files are no longer used. You can leave them in the repository or remove them when convenient.
 
-Then visit http://localhost:8000.
+## Customize projects
 
-## Customize before publishing
+Edit the project articles in index.html. The Sales Performance, ShopFlow and Python Log Activity projects are starter learning projects with no confirmed repository URLs. Replace the "Repository link not yet added" paragraph with an anchor using the correct project URL once a repository exists.
 
-1. Open `config.js` and fill in the real URLs for your GitHub profile, LinkedIn and three project repositories. The optional email field accepts a `mailto:` link. Empty links are intentionally inactive.
-2. Edit project descriptions, technologies, skills and about section in `index.html`. The starting content reflects known prior work and learning projects; verify wording and project status. Replace the illustrative project visuals with your actual dashboard/project screenshots if desired. Do not present illustrative bars as real project findings.
-3. In `styles.css`, change the custom properties at the top to customize the palette. The existing layout is optimized for desktop and mobile.
-4. To add a project, duplicate a project article inside the project grid, replace its description, and add a uniquely named entry to `config.js` matching the new link's `data-link` attribute. The URL must be HTTPS.
+To add experience later, create a new section with an id and add a matching navigation link.
 
-## Deploy on GitHub Pages
-
-### With the GitHub website
-
-1. Create a public repository named `YOUR-USERNAME.github.io` (replace YOUR-USERNAME with your actual GitHub username).
-2. Extract this ZIP. Upload the **contents** of the extracted portfolio folder directly to your repository's root. Make sure `index.html` is at the root, not inside another folder.
-3. Commit the files to `main`.
-4. Go to **Settings → Pages → Build and deployment**. Choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-5. Once published, visit `https://YOUR-USERNAME.github.io/`.
-
-### With Git
-
-After creating an empty repository on GitHub, run these commands from the extracted portfolio directory:
-
-```bash
-git init
-git add .
-git commit -m "Create data analytics portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io.git
-git push -u origin main
-```
-
-Then enable GitHub Pages as described above. For future changes, edit the files, then run:
-
-```bash
-git add .
-git commit -m "Update portfolio"
-git push
-```
-
-Official GitHub guide: https://docs.github.com/en/pages/quickstart
-
-## Files
-
-- `index.html` — Sections, personal information, project cards, about section and links
-- `styles.css` — Design, responsive layout and accessibility styles
-- `config.js` — All external link destinations in one place
-- `script.js` — Link validation, mobile navigation and dynamic copyright year
-- `favicon.svg` — Browser tab icon
-- `.nojekyll` — Optional marker to serve this static site without Jekyll
-- `README.md` — Setup, customization and deployment instructions
-
-## Privacy
-
-A GitHub Pages website is public. Do not commit passwords, API keys, employer-owned scripts, confidential screenshots, internal hostnames, customer information or other sensitive data. Review and sanitize any linked project repos, especially prior employer-related SQL scripts.
+No resume or employment history is included.
